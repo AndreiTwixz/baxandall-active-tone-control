@@ -1,0 +1,1 @@
+This project aims to design and simulate a Baxandall tone control circuit. The technologies used are OrCAD Lite for circuit testing, and the PCB was created using KiCad. More details about this circuit are available in the "Proiect docs" folder.
