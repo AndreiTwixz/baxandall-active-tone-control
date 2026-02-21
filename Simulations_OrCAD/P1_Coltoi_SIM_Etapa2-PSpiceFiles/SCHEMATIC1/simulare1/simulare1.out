@@ -1,0 +1,250 @@
+
+**** 01/24/26 12:19:58 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulare1"  [ C:\Users\User\Desktop\P1_Etapa2_Coltoi_Andrei_432A\p1_coltoi_sim_etapa2-pspicefiles\schematic1
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "simulare1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\User\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 10ms 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source P1_COLTOI_SIM_ETAPA2
+V_V2         V+ 0 18Vdc
+C_C5         N57749 N57763  4.7u  TC=0,0 
+R_R2         N57821 N57749  510k TC=0,0 
+V_V1         N57981 0  AC 0.1
++SIN 0 0.1 1k 0 0 0
+C_C10         N57805 N57573  2.2n  TC=0,0 
+R_R17         0 VREF  10k TC=0,0 
+C_C9         N57763 N57773  2.2n  TC=0,0 
+R_R7         N57573 N58171  22k TC=0,0 
+R_R1         N578771 N57821  100k TC=0,0 
+C_C8         N58155 N58171  33n  TC=0,0 
+R_R8         N58155 N57785  47k TC=0,0 
+C_C1         N57981 N578771  4.7u  TC=0,0 
+R_R21         N57785 N57799  50k TC=0,0 
+R_R19         N58155 N58171  50k TC=0,0 
+R_R23         0 N57929  10k TC=0,0 
+X_U1A         N57599 N57821 V+ 0 N57749 LM324
+C_C11         N57573 N57929  4.7u  TC=0,0 
+R_R22         VREF V+  10k TC=0,0 
+R_R3         VREF N57599  68k TC=0,0 
+R_R5         N57799 N57805  8.2k TC=0,0 
+R_R4         N57773 N57779  8.2k TC=0,0 
+X_U2B         VREF N57785 V+ 0 N57573 LM324
+C_C7         N58145 N58155  33n  TC=0,0 
+R_R20         N57779 N57785  50k TC=0,0 
+R_R6         N57763 N58145  22k TC=0,0 
+C_C2         0 V+  100n  TC=0,0 
+C_C3         0 VREF  10u  TC=0,0 
+R_R18         N58145 N58155  50k TC=0,0 
+
+**** RESUMING simulare1.cir ****
+.END
+
+**** 01/24/26 12:19:58 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulare1"  [ C:\Users\User\Desktop\P1_Etapa2_Coltoi_Andrei_432A\p1_coltoi_sim_etapa2-pspicefiles\schematic1
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1A.dx        X_U1A.dy        X_U2B.dx        X_U2B.dy        
+          IS  800.000000E-18  800.000000E-18  800.000000E-18  800.000000E-18 
+          RS    1               1.000000E-03    1               1.000000E-03 
+         CJO                   10.000000E-12                   10.000000E-12 
+
+
+**** 01/24/26 12:19:58 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulare1"  [ C:\Users\User\Desktop\P1_Etapa2_Coltoi_Andrei_432A\p1_coltoi_sim_etapa2-pspicefiles\schematic1
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1A.qx        X_U2B.qx        
+               PNP             PNP             
+       LEVEL    1               1            
+          IS  800.000000E-18  800.000000E-18 
+          BF  166.7           166.7          
+          NF    1               1            
+          BR    1               1            
+          NR    1               1            
+         ISS    0               0            
+          RE    0               0            
+          RC    0               0            
+         CJE    0               0            
+         VJE     .75             .75         
+         CJC    0               0            
+         VJC     .75             .75         
+         MJC     .33             .33         
+        XCJC    1               1            
+         CJS    0               0            
+         VJS     .75             .75         
+          KF    0               0            
+          AF    1               1            
+          CN    2.2             2.2          
+           D     .52             .52         
+
+
+**** 01/24/26 12:19:58 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulare1"  [ C:\Users\User\Desktop\P1_Etapa2_Coltoi_Andrei_432A\p1_coltoi_sim_etapa2-pspicefiles\schematic1
+
+
+ ****     Current Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1A.sw2       X_U1A.sw1       X_U1A.sw3       X_U1A.sw4       
+         RON    1               1               1               1            
+        ROFF   10.000000E+06   10.000000E+06   10.000000E+06   10.000000E+06 
+         ION    0              -1.000000E-06   -1.000000E-06    0            
+        IOFF   -1.000000E-06    0               0              -1.000000E-06 
+
+
+               X_U2B.sw2       X_U2B.sw1       X_U2B.sw3       X_U2B.sw4       
+         RON    1               1               1               1            
+        ROFF   10.000000E+06   10.000000E+06   10.000000E+06   10.000000E+06 
+         ION    0              -1.000000E-06   -1.000000E-06    0            
+        IOFF   -1.000000E-06    0               0              -1.000000E-06 
+
+
+**** 01/24/26 12:19:58 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulare1"  [ C:\Users\User\Desktop\P1_Etapa2_Coltoi_Andrei_432A\p1_coltoi_sim_etapa2-pspicefiles\schematic1
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   V+)   18.0000  ( VREF)    9.0004  (N57573)    8.9949 (N57599)    9.0035     
+
+(N57749)    8.9804 (N57763)    8.9981 (N57773)    9.0003 (N57779)    9.0003     
+
+(N57785)    9.0003 (N57799)    9.0003 (N57805)    9.0003 (N57821)    9.0033     
+
+(N57929)    0.0000 (N57981)    0.0000 (N58145)    8.9981 (N58155)    8.9981     
+
+(N58171)    8.9959 (N578771)    9.0033                   (X_U1A.6) 3.701E-06    
+
+(X_U1A.7)    8.9804                   (X_U1A.8)    8.9804                       
+
+(X_U1A.9)    0.0000                   (X_U1A.a)   18.0000                       
+
+(X_U1A.b) 49.42E-09                   (X_U2B.6) 960.8E-09                       
+
+(X_U2B.7)    8.9949                   (X_U2B.8)    8.9949                       
+
+(X_U2B.9)    0.0000                   (X_U2B.a)   18.0000                       
+
+(X_U2B.b) 49.42E-09                   (X_U1A.10)    9.6111                      
+
+(X_U1A.11)     .0398                  (X_U1A.12)     .0396                      
+
+(X_U1A.13)    9.5972                  (X_U1A.14)    9.5972                      
+
+(X_U1A.53)   16.5000                  (X_U1A.54)     .8220                      
+
+(X_U1A.90)-44.95E-06                  (X_U1A.91)   40.0000                      
+
+(X_U1A.92)  -40.0000                  (X_U1A.99)    9.0000                      
+
+(X_U2B.10)    9.6080                  (X_U2B.11)     .0398                      
+
+(X_U2B.12)     .0396                  (X_U2B.13)    9.5941                      
+
+(X_U2B.14)    9.5942                  (X_U2B.53)   16.5000                      
+
+(X_U2B.54)     .8220                  (X_U2B.90)-44.95E-06                      
+
+(X_U2B.91)   40.0000                  (X_U2B.92)  -40.0000                      
+
+(X_U2B.99)    9.0000                  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V2        -4.898E-03
+    V_V1         0.000E+00
+    X_U1A.vb     3.701E-11
+    X_U1A.vc     7.520E-12
+    X_U1A.ve     8.047E-12
+    X_U1A.vlim  -4.495E-08
+    X_U1A.vlp   -4.000E-11
+    X_U1A.vln   -4.000E-11
+    X_U2B.vb     9.608E-12
+    X_U2B.vc     7.506E-12
+    X_U2B.ve     8.061E-12
+    X_U2B.vlim  -4.495E-08
+    X_U2B.vlp   -4.000E-11
+    X_U2B.vln   -4.000E-11
+
+    TOTAL POWER DISSIPATION   8.82E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 01/24/26 12:19:58 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulare1"  [ C:\Users\User\Desktop\P1_Etapa2_Coltoi_Andrei_432A\p1_coltoi_sim_etapa2-pspicefiles\schematic1
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .08
+

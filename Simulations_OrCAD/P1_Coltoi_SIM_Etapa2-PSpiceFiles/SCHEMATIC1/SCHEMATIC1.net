@@ -1,0 +1,30 @@
+* source P1_COLTOI_SIM_ETAPA2
+V_V2         V+ 0 18Vdc
+C_C5         N57749 N57763  4.7u  TC=0,0 
+R_R2         N57821 N57749  510k TC=0,0 
+V_V1         N57981 0  AC 0.1
++SIN 0 0.1 1k 0 0 0
+C_C10         N57805 N57573  2.2n  TC=0,0 
+R_R17         0 VREF  10k TC=0,0 
+C_C9         N57763 N57773  2.2n  TC=0,0 
+R_R7         N57573 N58171  22k TC=0,0 
+R_R1         N578771 N57821  100k TC=0,0 
+C_C8         N58155 N58171  33n  TC=0,0 
+R_R8         N58155 N57785  47k TC=0,0 
+C_C1         N57981 N578771  4.7u  TC=0,0 
+R_R21         N57785 N57799  50k TC=0,0 
+R_R19         N58155 N58171  50k TC=0,0 
+R_R23         0 N57929  10k TC=0,0 
+X_U1A         N57599 N57821 V+ 0 N57749 LM324
+C_C11         N57573 N57929  4.7u  TC=0,0 
+R_R22         VREF V+  10k TC=0,0 
+R_R3         VREF N57599  68k TC=0,0 
+R_R5         N57799 N57805  8.2k TC=0,0 
+R_R4         N57773 N57779  8.2k TC=0,0 
+X_U2B         VREF N57785 V+ 0 N57573 LM324
+C_C7         N58145 N58155  33n  TC=0,0 
+R_R20         N57779 N57785  50k TC=0,0 
+R_R6         N57763 N58145  22k TC=0,0 
+C_C2         0 V+  100n  TC=0,0 
+C_C3         0 VREF  10u  TC=0,0 
+R_R18         N58145 N58155  50k TC=0,0 
